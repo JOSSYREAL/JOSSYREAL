@@ -24,6 +24,7 @@ while curious:
 - Incident response & digital forensics across multi-cloud and containerized environments
 - Threat hunting and adversary emulation (MITRE ATT&CK, Atomic Red Team)
 - Agentic AI automation for SOC workflows including built a Tier1 & 2 SOC analyst AI agent
+- Security Engineering - Prevention & Control Mechanism
 
 ## 🚀 Projects
 
