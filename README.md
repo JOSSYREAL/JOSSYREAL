@@ -1,4 +1,4 @@
-# Hi, I'm Joseph 👋
+# Hi, I'm Joseph 
 
 I started out building things, then learned how to break them.
 
@@ -31,6 +31,14 @@ while curious:
 LangGraph pipeline that ingests alerts from Google SecOps, CrowdStrike, and Wiz, enriches them with context, produces LLM-generated verdicts, and sends the result to Slack for analysts.
 `LangGraph` `Python` `Docker Compose` `Google SecOps` `CrowdStrike` `Wiz`
 📖 [Building an AI SOC analyst that knows when not to act](https://ojosephoyeyemi.medium.com/building-an-ai-soc-analyst-that-knows-when-not-to-act-334db07676bd)
+
+### 🛡️ Cloudflare Edge TTP Guard
+Built an automated security system on **Cloudflare Workers** to stop fast, AI-driven attacks without waiting for manual human review:
+- **Catches Proxy Switching:** Automatically blocks new proxy IPs that retry the exact same API request within 60 seconds of a blocked attack.
+- **Tracks Stolen Tokens:** Hashes login tokens (`SHA-256`) at the edge so if an attacker switches IPs or countries using the same session, every proxy IP they use is blocked automatically.
+- **Smart Scanner Detection:** Scans Cloudflare GraphQL logs every 2 minutes to block bots hunting for `/.env` files, debug endpoints, and API docs—while filtering out false alarms on React/Vue frontend sites.
+- **Instant Global Containment:** Pushes confirmed attackers to a global Cloudflare WAF blocklist and sends real-time alerts to Slack in under 2 minutes.
+- 📖 **Read the Engineering Case Study:** When Attackers Hack at AI Speed, Manual SOC Playbooks Are Already Dead
 
 ### 🧬 Detection-as-Code pipeline
 YARA-L 2.0 rules deployed to Google SecOps through Python scripts and GitLab CI, with version control and review. Hundreds of rules across cloud audit, Kubernetes, identity, and SaaS log sources, tuned from real noise analysis on production logs.
